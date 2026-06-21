@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucio — 光の周波数</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Lucio</h1>
+      <p class="subtitle">光の周波数</p>
+    </header>
+
+    <main>
+      <div id="player">
+        <div id="now-playing">
+          <div id="track-title">—</div>
+          <div id="track-status">再生待機中</div>
+        </div>
+
+        <div id="controls">
+          <button id="btn-play" class="btn-primary">再生を始める</button>
+          <button id="btn-skip" class="btn-secondary" disabled>次へ</button>
+        </div>
+
+        <div id="progress-wrap">
+          <div id="progress-bar">
+            <div id="progress-fill"></div>
+          </div>
+          <div id="time-display">
+            <span id="time-current">0:00</span>
+            <span id="time-total">0:00</span>
+          </div>
+        </div>
+
+        <div id="volume-wrap">
+          <label for="volume">音量</label>
+          <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8">
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>無限に続く、あなただけの放送局</p>
+    </footer>
+  </div>
+
+  <script>
+    const R2_BASE = "https://pub-9439804166b04f19bf159bb923b0e536.r2.dev";
+  </script>
+  <script src="radio.js"></script>
+</body>
+</html>
